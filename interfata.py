@@ -86,14 +86,14 @@ Viteza vantului: {vant} m/s
                 "Cheia API este invalida sau inca nu este activa!"
             )
 
-root = tk.Tk()
+aplicatie = tk.Tk()
 
-root.title("Aplicatie Meteo")
-root.geometry("450x450")
-root.resizable(False, False)
+aplicatie.title("Aplicatie Meteo")
+aplicatie.geometry("450x450")
+aplicatie.resizable(False, False)
 
 titlu = tk.Label(
-    root,
+    aplicatie,
     text="APLICATIE METEO",
     font=("Arial", 20, "bold")
 )
@@ -101,7 +101,7 @@ titlu = tk.Label(
 titlu.pack(pady=20)
 
 oras_label = tk.Label(
-    root,
+    aplicatie,
     text="Introdu orasul:",
     font=("Arial", 12)
 )
@@ -109,7 +109,7 @@ oras_label = tk.Label(
 oras_label.pack(pady=5)
 
 entry_oras = tk.Entry(
-    root,
+    aplicatie,
     font=("Arial", 14),
     width=25
 )
@@ -117,7 +117,7 @@ entry_oras = tk.Entry(
 entry_oras.pack(pady=10)
 
 buton = tk.Button(
-    root,
+    aplicatie,
     text="VERIFICA VREMEA",
     font=("Arial", 12, "bold"),
     command=verifica_meteo,
@@ -130,7 +130,7 @@ buton = tk.Button(
 buton.pack(pady=20)
 
 rezultat_label = tk.Label(
-    root,
+    aplicatie,
     text="Aici vor aparea informatiile meteo",
     font=("Arial", 12),
     justify="left"
@@ -138,4 +138,4 @@ rezultat_label = tk.Label(
 
 rezultat_label.pack(pady=15)
 
-root.mainloop()
+aplicatie.mainloop()
